@@ -1,0 +1,224 @@
+---
+## Author
+author:
+  name: Пашутина Анна Алексеевна
+  degrees:
+  orcid:
+  affiliation:
+    - name: Российский университет дружбы народов
+      country: Российская Федерация
+      postal-code: 117198
+      city: Москва
+      address: ул. Миклухо-Маклая, д. 6
+## Title
+title: Выполнение второго этапа Stepik
+subtitle: Презентация
+license: CC BY
+date: today
+date-format: "YYYY-MM-DD"
+ 
+## Fonts
+mainfont: Liberation Serif
+sansfont: Liberation Sans
+monofont: Liberation Mono
+mainfontoptions: Ligatures=TeX
+romanfontoptions: Ligatures=TeX
+sansfontoptions: Ligatures=TeX,Scale=MatchLowercase
+monofontoptions: Scale=MatchLowercase,Scale=0.9
+ 
+## Language
+lang: ru-RU
+ 
+## Format for both PDF and HTML presentations
+format:
+  beamer:
+    aspectratio: 169
+    slide-level: 2
+    latex-engine: xelatex
+    include-in-header:
+      - \usepackage{polyglossia}
+      - \setmainlanguage{russian}
+      - \setotherlanguage{english}
+  revealjs:
+    slide-level: 2
+    theme: default
+    transition: slide
+---
+ 
+# Информация
+ 
+## Докладчик
+ 
+:::::::::::::: {.columns align=center}
+::: {.column width="70%"}
+ 
+  * Пашутина Анна Алексеевна
+  * Студентка
+  * Российский университет дружбы народов
+  * 1032253642@rudn.ru
+  * группа НПИ-Бл-02-25
+ 
+:::
+::: {.column width="30%"}
+ 
+:::
+::::::::::::::
+ 
+# Цель работы
+ 
+- Закрепить навыки работы с удалённым сервером
+- Освоить обмен файлами, управление процессами
+- Изучить многопоточные приложения и tmux
+ 
+# Задание
+ 
+- Выполнить интерактивные задания на Stepik
+ 
+# Вопрос 1
+ 
+- Удалённый сервер можно использовать для вычислений и хранения любых данных.
+ 
+![](./image/image1.png)
+ 
+# Вопрос 2
+ 
+- Публичный ключ id_rsa.pub можно передавать открыто.
+ 
+![](./image/image2.png)
+ 
+# Вопрос 3
+ 
+- scp -r копирует папку рекурсивно по SSH.
+ 
+![](./image/image3.png){width=50%}
+ 
+# Вопрос 4
+ 
+- При ошибке apt-get install проверьте интернет-соединение.
+ 
+![](./image/image4.png){width=50%}
+ 
+# Вопрос 5
+ 
+- Filezilla — FTP-клиент для локальных и удалённых файлов.
+ 
+![](./image/image5.png)
+ 
+# Вопрос 6
+ 
+- Если программе нужен экран — настройте сервер или запустите на своём ПК.
+ 
+![](./image/image6.png)
+ 
+# Вопрос 7
+ 
+- Справка в Linux: help, --help, man.
+ 
+![](./image/image7.png)
+ 
+# Вопрос 8
+ 
+- FastQC принимает bam, sam, fastq.
+ 
+![](./image/image8.png)
+ 
+# Вопрос 9
+ 
+- ClustalW с опцией -align выполняет множественное выравнивание.
+ 
+![](./image/image9.png)
+ 
+# Вопрос 10
+ 
+- jobs покажет только незавершённые процессы.
+ 
+![](./image/image10.png){width=50%}
+ 
+# Вопрос 11
+ 
+- PID одинаковы в ps и top, в jobs — другие.
+ 
+![](./image/image11.png)
+ 
+# Вопрос 12
+ 
+- kill -9 завершает процесс мгновенно.
+ 
+![](./image/image12.png)
+ 
+# Вопрос 13
+ 
+- kill без опций отправляет SIGTERM — процесс завершится.
+ 
+![](./image/image13.png)
+ 
+# Вопрос 14
+ 
+- Остановленный процесс (Ctrl+Z) использует 0% CPU.
+ 
+![](./image/image14.png)
+ 
+# Вопрос 15
+ 
+- Память остаётся зарезервированной после остановки.
+ 
+![](./image/image15.png)
+ 
+# Вопрос 16
+ 
+- Принудительно завершить поток многопоточного приложения нельзя.
+ 
+![](./image/image16.png)
+ 
+# Вопрос 17
+ 
+- Установка bowtie2 через dnf.
+ 
+![](./image/image17.png)
+ 
+# Вопрос 18
+ 
+- Многопоточность только у bowtie2, не у bowtie2-build.
+ 
+![](./image/image18.png)
+ 
+# Вопрос 19
+ 
+- fg в другой вкладке не найдёт процесс.
+ 
+![](./image/image19.png)
+ 
+# Вопрос 20
+ 
+- exit в последней вкладке завершает tmux.
+ 
+![](./image/image20.png)
+ 
+# Вопрос 21
+ 
+- tmux сохраняет сессию на сервере после закрытия терминала.
+ 
+![](./image/image21.png)
+ 
+# Вопрос 22
+ 
+- При закрытии вкладки процесс внутри неё завершается.
+ 
+![](./image/image22.png)
+ 
+# Вопрос 23
+ 
+- Переименование вкладки: Ctrl+B и , (запятая).
+ 
+![](./image/image23.png)
+ 
+# Вопрос 24
+ 
+- Разделение работает только в текущей вкладке, после двух разделений — 3 части.
+ 
+![](./image/image24.png)
+ 
+# Выводы
+ 
+- Освоены удалённый сервер, обмен файлами, управление процессами
+- Изучены многопоточные приложения и менеджер терминалов tmux
